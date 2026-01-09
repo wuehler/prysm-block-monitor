@@ -1,0 +1,20 @@
+# Config with credentials
+file_monitor_config.json
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+
+# Environment
+.env
+.venv
+venv/
